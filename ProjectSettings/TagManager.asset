@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ground
+  - Key
+  - Heal
+  - Teleport
+  - Buff
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Player
+  - Enemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: 3
+    uniqueID: 2422663627
+    locked: 0
+  - name: 2
+    uniqueID: 3734333635
+    locked: 0
+  - name: 1
+    uniqueID: 3950888375
+    locked: 0
+  - name: Grass
+    uniqueID: 1909927489
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
